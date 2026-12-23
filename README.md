@@ -1,4 +1,4 @@
-# AD_USERNAME_GEN
+# AD_GEN
 
 A simple Python tool that generates Active Directory username candidates (`sAMAccountName`, UPN, and NetBIOS) from people's names.
 
@@ -16,19 +16,19 @@ A simple Python tool that generates Active Directory username candidates (`sAMAc
 
 ```bash
 # Single name
-python3 adgen.py "John Smith"
+python3 AD_GEN.py "John Smith"
 
 # Include UPN (user@domain) and NetBIOS (DOMAIN\user) formats
-python3 adgen.py "John Q Smith" --domain contoso.com --netbios CONTOSO
+python3 AD_GEN.py "John Q Smith" --domain contoso.com --netbios CONTOSO
 
 # Use only specific formats and show which format produced each name
-python3 adgen.py "John Smith" -f flast,first.last,flast[N] --show-meta
+python3 AD_GEN.py "John Smith" -f flast,first.last,flast[N] --show-meta
 
 # Read from a file and save output
-python3 adgen.py -i names.csv --domain contoso.com -o out.txt
+python3 AD_GEN.py -i names.csv --domain contoso.com -o out.txt
 
 # See all available formats
-python3 adgen.py --list-formats
+python3 AD_GEN.py --list-formats
 ```
 
 ## Options
